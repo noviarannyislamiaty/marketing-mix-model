@@ -1,0 +1,6 @@
+channel,mean_spend,decay,half_sat,slope,beta,pattern,true_roi
+search_ads,20000,0.2,1.5,1.5,90000,always_on,1.534160531288633
+social_ads,15000,0.4,1.0,1.2,40000,always_on,1.2782688749719753
+tv,30000,0.7,0.5,2.0,50000,flighted,1.1589746959746272
+email,3000,0.1,0.6,1.0,14000,always_on,2.7622940128596847
+influencer,8000,0.5,0.9,1.5,16000,bursty,0.8505041368621324

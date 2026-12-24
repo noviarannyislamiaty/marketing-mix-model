@@ -1,0 +1,18 @@
+wrote 156 weeks to data/weekly_marketing.csv (seed=42)
+train R2=0.956  train MAPE=1.69%  CV MAPE=1.79%  holdout R2=0.912  holdout MAPE=2.09%  alpha=0.0
+             roi  roi_lo  roi_hi  true_roi  mroi  true_mroi
+channel                                                    
+search_ads  1.40    1.21    1.67      1.53  1.41       1.42
+social_ads  1.43    0.73    2.03      1.28  0.69       0.75
+tv          1.16    1.00    1.42      1.16  0.55       0.50
+email       3.80    1.33    6.95      2.76  2.43       1.05
+influencer  0.74    0.57    1.01      0.85  0.40       0.48
+            current_spend  optimal_spend  spend_change_pct
+channel                                                   
+search_ads        20000.0        30766.0              54.0
+social_ads        15000.0        10445.0             -30.0
+tv                30000.0        23034.0             -23.0
+email              3000.0         5250.0              75.0
+influencer         8000.0         6505.0             -19.0
+optimizer: weekly uplift $7,424 (+6.6% of media-driven revenue)
+under TRUE curves: recommended plan uplift $5,400/wk, oracle best $6,261/wk

@@ -1,0 +1,21 @@
+{
+  "n_weeks": 156,
+  "n_train": 130,
+  "holdout_weeks": 26,
+  "alpha": 0.0,
+  "cv_mape_pct": 1.7877878776775866,
+  "train_r2": 0.9557670476097841,
+  "train_mape_pct": 1.6859609000933022,
+  "holdout_r2": 0.9123012883137366,
+  "holdout_mape_pct": 2.0889176568584498,
+  "optimizer_current_weekly_media_revenue": 112426.06507348105,
+  "optimizer_optimal_weekly_media_revenue": 119850.24104394787,
+  "optimizer_weekly_uplift": 7424.175970466822,
+  "optimizer_uplift_pct_of_media_revenue": 6.603607415784252,
+  "optimizer_weekly_budget": 76000.00025641026,
+  "optimizer_optimal_budget": 76000.00025641026,
+  "optimizer_replay_uplift_total_period": 1162385.7867341824,
+  "true_weekly_uplift_of_recommended_plan": 5399.569762808722,
+  "true_weekly_uplift_of_oracle_plan": 6261.154204621853,
+  "roi_mean_abs_err": 0.28895636079942816
+}

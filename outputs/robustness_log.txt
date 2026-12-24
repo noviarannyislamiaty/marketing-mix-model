@@ -1,0 +1,19 @@
+ seed  holdout_r2  holdout_mape_pct  roi_mean_abs_err  pred_uplift  true_uplift_of_plan  oracle_uplift  ci_coverage  roi_err_search_ads  roi_err_social_ads  roi_err_tv  roi_err_email  roi_err_influencer
+    1       0.942             1.985             0.306    11676.172             3208.317       6261.154          1.0              -0.129              -0.443      -0.085         -0.698               0.176
+    2       0.892             1.726             0.509     9195.417             4132.222       6261.154          1.0               0.019              -0.044      -0.088         -2.275              -0.119
+    3       0.932             2.008             0.715     5126.056             5136.633       6261.154          0.8               0.339              -0.150       0.280         -2.423               0.381
+    4       0.901             1.472             0.538     7302.222             4423.250       6261.154          0.8              -0.239              -0.359      -0.002         -1.693              -0.399
+    5       0.919             1.743             0.545     5918.292             4643.854       6261.154          1.0              -0.214               0.434       0.009         -1.785               0.285
+mean:
+holdout_r2                0.917
+holdout_mape_pct          1.787
+roi_mean_abs_err          0.523
+pred_uplift            7843.632
+true_uplift_of_plan    4308.855
+oracle_uplift          6261.154
+ci_coverage               0.920
+roi_err_search_ads       -0.045
+roi_err_social_ads       -0.112
+roi_err_tv                0.023
+roi_err_email            -1.775
+roi_err_influencer        0.065
